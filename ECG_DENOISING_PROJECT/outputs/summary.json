@@ -1,0 +1,9 @@
+{
+  "len_original": 4000,
+  "len_start": 3900,
+  "len_final": 2400,
+  "gaps_count": 1,
+  "outliers_count_start": 1,
+  "rdropouts_count_start": 1,
+  "motions_count_start": 1
+}

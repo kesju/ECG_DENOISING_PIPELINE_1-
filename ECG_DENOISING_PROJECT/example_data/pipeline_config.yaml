@@ -1,0 +1,21 @@
+fs: 200
+memory_lean: true
+filter:
+  enabled: true
+  method: butterworth   # "butterworth", "fir", "bessel", "savgol"
+  type: highpass   # 'bandpass', 'highpass'
+  lowcut: 0.5
+  highcut: 90.0
+  order: 5
+outliers:
+  enabled: true
+rdropouts:
+  enabled: true
+  win: 40
+  var_thresh: 1.0e-5
+  merge_gap: 10
+motions:
+  enabled: true
+  win: 20
+  std_thresh: 0.15
+  merge_gap: 10
